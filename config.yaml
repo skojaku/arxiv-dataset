@@ -1,0 +1,2 @@
+raw_dir: "/data/datasets/arxiv/raw"
+output_dir: "/data/datasets/arxiv/preprocessed"
